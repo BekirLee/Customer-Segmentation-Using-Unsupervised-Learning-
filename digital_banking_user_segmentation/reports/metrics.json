@@ -1,0 +1,14 @@
+{
+  "rows": 3600,
+  "features": 17,
+  "kmeans_silhouette": 0.29977547381688563,
+  "agglomerative_silhouette": 0.2991738151284037,
+  "adjusted_rand_index": 0.9899884228760233,
+  "pca_variance_pc1": 0.44498981570829627,
+  "pca_variance_pc2": 0.10073644672955634,
+  "cluster_sizes": {
+    "Highly engaged users": 1860,
+    "Occasional users": 1022,
+    "Transfer-oriented users": 718
+  }
+}
